@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palestine GIS Viewer</title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="https://unpkg.com/esri-leaflet@3.0.14/dist/esri-leaflet.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+<div id="map"></div>
+
+<button id="findMe">📍 Find Me</button>
+
+<div class="logo-panel">
+    <img src="PPU_logo.png" alt="Logo">
+</div>
+
+<div class="leaflet-panel">
+    <img src="leafleat_logo.png" alt="Leaflet">
+</div>
+<div id="coords">
+    Palestine Grid 1923<br>
+    Easting: <span id="x">0</span><br>
+    Northing: <span id="y">0</span>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.9.2/proj4.js"></script>
+<script src="js.js"></script>
+
+</body>
+</html>
